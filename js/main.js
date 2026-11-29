@@ -11,7 +11,7 @@ const PORTFOLIO_CONFIG = {
   email: "pawarshashank222@gmail.com",
   resume: {
     // Example when ready: "assets/Shashank_Pawar_Resume.pdf"
-    url: "",
+    url: "assets/images/Shashank_Pawar_Full_Stack_Developer_Intern_Resume_Professional.pdf",
     filename: "Shashank_Pawar_Resume.pdf"
   },
   featuredProjects: {
